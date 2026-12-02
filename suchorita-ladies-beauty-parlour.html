@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#6d2945">
+  <meta name="description" content="A warm, personal beauty parlour experience at Suchorita Ladies Beauty Parlour, Midnapore. Call or WhatsApp to enquire about an appointment.">
+  <title>Suchorita Ladies Beauty Parlour | Midnapore</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--wine:#6d2945;--rose:#b86b83;--blush:#f8edf0;--cream:#fffaf7;--ink:#30242a;--muted:#766a70;--gold:#c49a62}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:"DM Sans",sans-serif;line-height:1.6}
+    a{color:inherit;text-decoration:none}img{display:block;max-width:100%}.container{width:min(1120px,92%);margin:auto}
+    .topline{background:var(--wine);color:#fff;text-align:center;padding:8px 12px;font-size:12px;letter-spacing:.08em}
+    header{position:sticky;top:0;z-index:10;background:#fffaf7ed;backdrop-filter:blur(12px);border-bottom:1px solid #eadde0}
+    .nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{display:flex;align-items:center;gap:12px}.brand-mark{width:42px;height:42px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--wine);font-family:"Playfair Display";font-size:23px}
+    .brand-name{font-family:"Playfair Display",serif;font-size:18px;line-height:1.1;color:var(--wine)}.brand-name small{display:block;font:600 9px "DM Sans";letter-spacing:.2em;color:var(--muted);margin-top:5px}
+    .navlinks{display:flex;align-items:center;gap:26px;font-size:13px;font-weight:600}.navlinks a:hover{color:var(--rose)}
+    .btn{display:inline-flex;justify-content:center;align-items:center;gap:8px;border-radius:999px;padding:13px 21px;font-weight:700;font-size:13px;transition:.2s}
+    .btn-primary{background:var(--wine);color:white;box-shadow:0 8px 22px #6d294526}.btn-primary:hover{background:#512037;transform:translateY(-2px)}
+    .btn-outline{border:1px solid #d7b9c3;color:var(--wine);background:#fff}.btn-outline:hover{background:var(--blush)}
+    .hero{padding:58px 0 72px;overflow:hidden;background:radial-gradient(circle at 8% 15%,#f4e2e7 0,transparent 32%),linear-gradient(110deg,#fffaf7 0%,#f9eff0 100%)}
+    .hero-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:48px;align-items:center}
+    .eyebrow{color:var(--rose);font-size:11px;font-weight:700;letter-spacing:.2em;text-transform:uppercase}
+    h1,h2,h3{font-family:"Playfair Display",serif;font-weight:600;line-height:1.13}
+    h1{font-size:clamp(42px,5.3vw,66px);margin:17px 0 18px;color:#452333;letter-spacing:-.025em}
+    h1 em{font-style:normal;color:var(--rose)}.hero-copy{max-width:490px;color:var(--muted);font-size:16px}
+    .hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin:28px 0 24px}.small-note{font-size:12px;color:var(--muted)}
+    .hero-visual{position:relative;min-height:475px}.hero-photo{position:absolute;inset:0 22px 18px 34px;border-radius:48% 48% 18px 18px;overflow:hidden;box-shadow:0 25px 55px #6d294526}
+    .hero-photo img{width:100%;height:100%;object-fit:cover}
+    .hero-stamp{position:absolute;left:0;bottom:0;background:#fff;padding:18px 21px;border-radius:14px;box-shadow:0 12px 35px #42202a20;max-width:210px}
+    .hero-stamp strong{display:block;font-family:"Playfair Display";font-size:18px;color:var(--wine)}.hero-stamp span{font-size:11px;color:var(--muted)}
+    .section{padding:82px 0}.section-head{text-align:center;max-width:650px;margin:0 auto 42px}.section-head h2{font-size:clamp(32px,4vw,44px);margin:12px 0;color:#452333}.section-head p{color:var(--muted);margin:0}
+    .about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:center}.about-photo{height:450px;border-radius:18px;overflow:hidden;position:relative}.about-photo img{width:100%;height:100%;object-fit:cover}
+    .about-copy h2{font-size:42px;margin:12px 0 18px;color:#452333}.about-copy p{color:var(--muted)}.signature{font-family:"Playfair Display";font-style:italic;color:var(--wine);font-size:22px;margin-top:22px}
+    .services{background:var(--blush)}.service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .service{background:#fff;border:1px solid #f0dfe4;border-radius:16px;padding:26px 23px;min-height:190px;transition:.2s}.service:hover{transform:translateY(-5px);box-shadow:0 15px 35px #6d294512}
+    .service-icon{width:43px;height:43px;border-radius:50%;display:grid;place-items:center;background:#f8edf0;color:var(--wine);font-size:20px;margin-bottom:17px}
+    .service h3{font-size:22px;margin:0 0 9px;color:#51283b}.service p{font-size:13px;color:var(--muted);margin:0}
+    .personal{background:#fff}.personal-panel{background:linear-gradient(120deg,#57243b,#87445e);color:#fff;border-radius:22px;padding:48px;display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center}
+    .personal-panel h2{font-size:36px;margin:10px 0 14px}.personal-panel p{color:#f2dfe6;max-width:570px}.personal-panel .btn{background:#fff;color:var(--wine);width:max-content}
+    .promise-list{display:grid;gap:14px}.promise{display:flex;gap:12px;align-items:center;font-size:14px}.check{width:26px;height:26px;border-radius:50%;background:#ffffff20;display:grid;place-items:center;color:#f6d7a7}
+    .gallery-grid{display:grid;grid-template-columns:1.1fr .9fr .9fr;grid-template-rows:190px 190px;gap:14px}.gallery-grid img{width:100%;height:100%;object-fit:cover;border-radius:14px}.gallery-grid img:first-child{grid-row:span 2}
+    .contact{background:#fbf0f2}.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:35px;align-items:stretch}.contact-card{background:#fff;border-radius:18px;padding:32px}.contact-card h2{font-size:36px;margin:8px 0 14px;color:#452333}.contact-item{display:flex;gap:14px;margin:22px 0;align-items:flex-start}.contact-icon{width:38px;height:38px;flex:none;border-radius:50%;background:var(--blush);display:grid;place-items:center;color:var(--wine)}
+    .contact-item strong{display:block;font-size:13px}.contact-item span{font-size:13px;color:var(--muted)}
+    .map{border:0;width:100%;height:100%;min-height:390px;border-radius:18px;filter:saturate(.85)}
+    footer{background:#351d29;color:#f8eaf0;padding:30px 0}.footer-row{display:flex;justify-content:space-between;gap:18px;align-items:center}.footer-brand{font-family:"Playfair Display";font-size:20px}.footer-small{font-size:11px;color:#d6bac5}
+    .float-wa{position:fixed;right:18px;bottom:18px;z-index:20;background:#1eaa61;color:#fff;border-radius:50px;padding:13px 18px;font-size:13px;font-weight:700;box-shadow:0 8px 25px #0003}
+    @media(max-width:800px){.nav{height:66px}.navlinks{display:none}.hero{padding:42px 0 52px}.hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr;gap:32px}.hero-visual{min-height:390px}.hero-photo{inset:0 12px 15px 22px}.section{padding:62px 0}.about-photo{height:340px}.service-grid{grid-template-columns:repeat(2,1fr)}.personal-panel{grid-template-columns:1fr;padding:32px 25px}.gallery-grid{grid-template-rows:145px 145px;gap:9px}.map{min-height:320px}.footer-row{flex-direction:column;text-align:center}}
+    @media(max-width:480px){h1{font-size:43px}.hero-copy{font-size:14px}.hero-visual{min-height:330px}.service-grid{grid-template-columns:1fr}.service{min-height:unset}.gallery-grid{grid-template-columns:1fr 1fr;grid-template-rows:180px 130px 130px}.gallery-grid img:first-child{grid-row:auto;grid-column:span 2}.section-head{margin-bottom:30px}.about-copy h2{font-size:34px}.float-wa{right:12px;bottom:12px}.contact-card{padding:25px}}
+  </style>
+</head>
+<body>
+  <div class="topline">A LITTLE TIME FOR YOURSELF · নিজের যত্নের সুন্দর মুহূর্ত</div>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#home" aria-label="Suchorita Ladies Beauty Parlour home">
+        <span class="brand-mark">S</span><span class="brand-name">Suchorita<small>LADIES BEAUTY PARLOUR</small></span>
+      </a>
+      <nav class="navlinks" aria-label="Main navigation"><a href="#about">Our Story</a><a href="#services">Services</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a></nav>
+      <a class="btn btn-primary" href="https://wa.me/917863913853?text=Hello%20Suchorita%20Ladies%20Beauty%20Parlour%2C%20I%20would%20like%20to%20enquire%20about%20an%20appointment." target="_blank" rel="noopener">Book an Enquiry ↗</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">Beauty · Care · Confidence</div>
+          <h1>Feel beautiful.<br><em>Feel like you.</em></h1>
+          <p class="hero-copy">A little pause from your busy day, a little care just for you. Visit Suchorita Ladies Beauty Parlour for a warm, personal beauty experience in Midnapore.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://wa.me/917863913853?text=Hello%2C%20I%20would%20like%20to%20know%20more%20about%20your%20services." target="_blank" rel="noopener">WhatsApp Us ↗</a>
+            <a class="btn btn-outline" href="#services">Explore Services</a>
+          </div>
+          <div class="small-note">Friendly care · Personal attention · Enquire before visiting</div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-photo"><img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1100&q=85" alt="A woman enjoying a beauty salon experience"></div>
+          <div class="hero-stamp"><strong>Your moment. Your glow.</strong><span>আপনার সৌন্দর্য, আপনার আত্মবিশ্বাস</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container about-grid">
+        <div class="about-photo"><img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1000&q=85" alt="Bright and welcoming beauty salon interior"></div>
+        <div class="about-copy">
+          <div class="eyebrow">Welcome to Suchorita</div>
+          <h2>Beauty care that feels personal.</h2>
+          <p>Every person has their own style, comfort and idea of beauty. We believe your beauty experience should begin with listening to you—not a one-size-fits-all approach.</p>
+          <p>Whether you are getting ready for a special occasion or simply making time for yourself, let us know what you have in mind. We’ll be happy to discuss the right service for you.</p>
+          <div class="signature">With care, Suchorita</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section services" id="services">
+      <div class="container">
+        <div class="section-head"><div class="eyebrow">A little care goes a long way</div><h2>Explore our beauty services</h2><p>Tell us what you’re looking for and ask us about availability, service details and pricing.</p></div>
+        <div class="service-grid">
+          <article class="service"><div class="service-icon">✦</div><h3>Skin Care</h3><p>Ask about facial and skin-care options suited to your preferences.</p></article>
+          <article class="service"><div class="service-icon">❀</div><h3>Hair Care</h3><p>Enquire about hair styling and everyday hair-care services.</p></article>
+          <article class="service"><div class="service-icon">♡</div><h3>Makeup</h3><p>Discuss a makeup look for your occasion and personal style.</p></article>
+          <article class="service"><div class="service-icon">✧</div><h3>Bridal & Occasion</h3><p>Planning a special day? Contact us to discuss your requirements.</p></article>
+          <article class="service"><div class="service-icon">☼</div><h3>Beauty & Grooming</h3><p>Ask about available grooming services and suitable options.</p></article>
+          <article class="service"><div class="service-icon">❋</div><h3>Personal Consultation</h3><p>Share what you need and get in touch before planning your visit.</p></article>
+        </div>
+        <p class="small-note" style="text-align:center;margin-top:20px">Service categories shown for website layout. Please confirm the parlour’s actual service menu before publishing.</p>
+      </div>
+    </section>
+
+    <section class="section personal">
+      <div class="container personal-panel">
+        <div><div class="eyebrow" style="color:#f0c7d4">A warm welcome awaits</div><h2>Come as you are.<br>Leave feeling confident.</h2><p>Your comfort matters. Tell us what you’re looking for, ask your questions and enquire about a convenient appointment.</p><a class="btn" href="https://wa.me/917863913853?text=Hello%20Suchorita%20Ladies%20Beauty%20Parlour%2C%20I%20would%20like%20to%20enquire%20about%20an%20appointment." target="_blank" rel="noopener">Let’s Talk on WhatsApp ↗</a></div>
+        <div class="promise-list"><div class="promise"><span class="check">✓</span> A friendly, welcoming experience</div><div class="promise"><span class="check">✓</span> Time to discuss your preferences</div><div class="promise"><span class="check">✓</span> Enquiry before you make a visit</div></div>
+      </div>
+    </section>
+
+    <section class="section" id="gallery">
+      <div class="container">
+        <div class="section-head"><div class="eyebrow">A glimpse of beauty</div><h2>Beauty inspiration</h2><p>A few visual inspirations for your next self-care moment.</p></div>
+        <div class="gallery-grid">
+          <img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?auto=format&fit=crop&w=1000&q=85" alt="Beauty portrait inspiration">
+          <img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=700&q=85" alt="Makeup brushes and beauty products">
+          <img src="https://images.unsplash.com/photo-1524250502761-1ac6f2e30d43?auto=format&fit=crop&w=700&q=85" alt="Skincare and beauty inspiration">
+          <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=700&q=85" alt="Beauty products">
+          <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=700&q=85" alt="Natural makeup look">
+        </div>
+        <p class="small-note" style="text-align:center;margin-top:16px">Gallery images are illustrative stock photos, not confirmed photos of the parlour or its customers.</p>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-card">
+          <div class="eyebrow">We’d love to hear from you</div><h2>Let’s plan your visit.</h2>
+          <p style="color:var(--muted);font-size:14px">Have a question about a service? Call or WhatsApp us before visiting.</p>
+          <div class="contact-item"><div class="contact-icon">⌖</div><div><strong>Find us</strong><span>Near Medinipore Bangla School,<br>Midnapore, West Bengal 721101, India</span></div></div>
+          <div class="contact-item"><div class="contact-icon">☎</div><div><strong>Call us</strong><span><a href="tel:+917863913853">+91 78639 13853</a></span></div></div>
+          <div class="contact-item"><div class="contact-icon">◷</div><div><strong>Opening hours</strong><span>Please call to confirm today’s timings.</span></div></div>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:25px">
+            <a class="btn btn-primary" href="tel:+917863913853">Call Now</a>
+            <a class="btn btn-outline" href="https://wa.me/917863913853" target="_blank" rel="noopener">WhatsApp</a>
+            <a class="btn btn-outline" href="https://www.google.com/maps/search/?api=1&query=Suchorita%20Ladies%20Beauty%20Parlour%2C%20Midnapore%2C%20West%20Bengal" target="_blank" rel="noopener">Get Directions ↗</a>
+          </div>
+        </div>
+        <iframe class="map" title="Map showing Suchorita Ladies Beauty Parlour area" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Medinipore%20Bangla%20School%2C%20Midnapore%2C%20West%20Bengal%20721101&output=embed"></iframe>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="container footer-row"><div><div class="footer-brand">Suchorita Ladies Beauty Parlour</div><div class="footer-small">A little care. A little confidence. A lot of you.</div></div><div class="footer-small">Midnapore, West Bengal · <a href="tel:+917863913853">+91 78639 13853</a></div><div class="footer-small">© <span id="year"></span> Suchorita. All rights reserved.</div></div></footer>
+  <a class="float-wa" href="https://wa.me/917863913853?text=Hello%2C%20I%20would%20like%20to%20enquire." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">WhatsApp ✆</a>
+  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
